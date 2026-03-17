@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACTIV8 GYM | SPA • East Legon</title>
+    <link rel="icon" type="image/png" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html"><img src="logo.jpg" alt="ACTIV8 Logo"></a>
+                <div class="logo-text">
+                    <span class="activ8">ACTIV8</span>
+                    <span class="gymspa">GYM | SPA</span>
+                </div>
+            </div>
+            <div class="mode-toggle" onclick="toggleMode()">
+                <i id="mode-icon" class="fas fa-sun"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg" style="background-image: url('cardio.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">ELEVATE YOUR<br>EVERYDAY</h1>
+            <p class="hero-subtitle">Premium fitness &amp; wellness in the heart of East Legon</p>
+            <a href="services.html" class="cta-btn">EXPLORE MEMBERSHIP</a>
+        </div>
+        <div class="scroll-hint">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- QUICK FACILITIES -->
+    <section class="facilities">
+        <div class="section-header">
+            <h2>Our World-Class Spaces</h2>
+        </div>
+        <div class="cards-grid">
+            <!-- Card 1 -->
+            <div class="glass-card" onclick="window.location='services.html'">
+                <img src="weights.jpg" alt="Strength Zone" id="card_1">
+                <div class="card-content">
+                    <h3>Strength &amp; Weights</h3>
+                    <p>State-of-the-art dumbbell racks, Olympic platforms &amp; premium machines</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="glass-card" onclick="window.location='services.html'">
+                <img src="cardio.jpg" alt="Cardio Zone">
+                <div class="card-content">
+                    <h3>Cardio &amp; HIIT</h3>
+                    <p>Technogym treadmills, stair climbers &amp; battle ropes</p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="glass-card" onclick="window.location='services.html'">
+                <img src="studio.jpg" alt="Studio">
+                <div class="card-content">
+                    <h3>Functional Studio</h3>
+                    <p>Group classes, yoga, Pilates &amp; recovery area with stability balls</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM TEASER -->
+    <section class="team-teaser">
+        <div class="glass-card full-width">
+            <img src="team.jpg" alt="Our Community">
+            <div class="card-content">
+                <h3>Meet the ACTIV8 Family</h3>
+                <p>Passionate trainers &amp; members who push limits together</p>
+                <a href="about.html" class="text-link">Learn Our Story →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER TEASER -->
+    <footer class="footer">
+        <p>&copy; 2026 ACTIV8 GYM &amp; SPA • East Legon, Accra</p>
+    </footer>
+
+    <!-- BOTTOM NAV -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="about.html" class="nav-item">
+            <i class="fas fa-users"></i>
+            <span>About</span>
+        </a>
+        <a href="services.html" class="nav-item">
+            <i class="fas fa-dumbbell"></i>
+            <span>Services</span>
+        </a>
+        <a href="gallery.html" class="nav-item">
+            <i class="fas fa-images"></i>
+            <span>Gallery</span>
+        </a>
+        <a href="contact.html" class="nav-item">
+            <i class="fas fa-phone"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <!-- WHATSAPP FLOATING -->
+    <a href="https://wa.me/233531090902" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
